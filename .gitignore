@@ -1,0 +1,14 @@
+*.mp4
+*.mov
+*.apk
+*.aab
+node_modules/
+.expo/
+.gradle/
+build/
+local.properties
+*
+!Lab02/
+!Lab02/**
+!.gitignore
+!README.md
